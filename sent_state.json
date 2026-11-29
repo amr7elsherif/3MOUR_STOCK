@@ -11,7 +11,14 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348169&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348170&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348171&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348172&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348172&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348173&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348174&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348175&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348176&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348177&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348179&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348180&All="
   ],
   "significant_articles": [
     {
@@ -23,6 +30,16 @@
       "title": "العامة للصوامع والتخزين (GSSC.CA) القوائم المالية",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348170&All=",
       "ticker": "GSSC.CA"
+    },
+    {
+      "title": "مصر لإنتاج الأسمدة - موبكو (MFPC.CA) - تقرير الجهاز المركزى للمحاسبات",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348175&All=",
+      "ticker": "MFPC.CA"
+    },
+    {
+      "title": "التعمير والاستشارات الهندسية (DAPH.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348174&All=",
+      "ticker": "DAPH.CA"
     }
   ]
 }
