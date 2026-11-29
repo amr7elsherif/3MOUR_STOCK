@@ -26,7 +26,9 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348186&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348187&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348188&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348190&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348190&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348201&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348202&All="
   ],
   "significant_articles": [
     {
@@ -48,6 +50,11 @@
       "title": "التعمير والاستشارات الهندسية (DAPH.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348174&All=",
       "ticker": "DAPH.CA"
+    },
+    {
+      "title": "الدلتا للسكر (SUGR.CA) -  القوائم المالية - باللغة الانجليزية",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348202&All=",
+      "ticker": "SUGR.CA"
     }
   ]
 }
