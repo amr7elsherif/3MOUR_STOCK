@@ -2,7 +2,18 @@
   "date": "29/11/2026",
   "sent_links": [
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348162&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348163&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348163&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348164&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348165&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348166&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348167&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348168&All="
   ],
-  "significant_articles": []
+  "significant_articles": [
+    {
+      "title": "أم بي للهندسةM.B (MBEG.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348165&All=",
+      "ticker": "MBEG.CA"
+    }
+  ]
 }
