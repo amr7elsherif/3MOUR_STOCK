@@ -27,7 +27,9 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348265&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348266&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348271&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348278&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348278&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348279&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=64076&All="
   ],
   "significant_articles": [
     {
@@ -44,6 +46,11 @@
       "title": "رواد السياحة - الرواد (ROTO.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348245&All=",
       "ticker": "ROTO.CA"
+    },
+    {
+      "title": "جولدن تكس للاصواف(GTWL.CA)  تقديم مستندات قيد حق الاكتتاب منفصلاً عن السهم الأصلي.",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=64076&All=",
+      "ticker": "GTWL.CA"
     }
   ]
 }
