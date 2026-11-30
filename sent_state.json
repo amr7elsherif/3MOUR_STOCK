@@ -1,4 +1,16 @@
 {
   "date": "30/11/2026",
-  "sent_links": []
+  "sent_links": [
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348234&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348235&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348236&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348237&All="
+  ],
+  "significant_articles": [
+    {
+      "title": "ارابيا انفستمنتس هولدنج (AIHC.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348235&All=",
+      "ticker": "AIHC.CA"
+    }
+  ]
 }
