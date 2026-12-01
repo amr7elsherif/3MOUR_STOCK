@@ -27,7 +27,10 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348314&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348315&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348316&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348317&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348317&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348321&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348322&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348325&All="
   ],
   "significant_articles": [
     {
@@ -54,6 +57,11 @@
       "title": "قرة لمشروعات الطاقة والاستثمار (KORA.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348293&All=",
       "ticker": "KORA.CA"
+    },
+    {
+      "title": "مصر للزيوت والصابون (MOSC.CA) مرفق القوائم المالية عن الفترة المالية المنتهية فى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348322&All=",
+      "ticker": "MOSC.CA"
     }
   ]
 }
