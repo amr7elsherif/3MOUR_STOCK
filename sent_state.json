@@ -1,4 +1,12 @@
 {
   "date": "01/12/2026",
-  "sent_links": []
+  "sent_links": [
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348280&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348281&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348282&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348283&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348284&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348285&All="
+  ],
+  "significant_articles": []
 }
