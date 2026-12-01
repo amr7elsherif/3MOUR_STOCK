@@ -12,7 +12,15 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348288&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348289&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348290&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348291&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348291&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348292&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348293&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348294&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348295&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348296&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348297&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348298&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348299&All="
   ],
   "significant_articles": [
     {
@@ -29,6 +37,16 @@
       "title": "جولدن تكس للاصواف (GTWL.CA) بيان من الهيئة العامة للرقابة المالية",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348288&All=",
       "ticker": "GTWL.CA"
+    },
+    {
+      "title": "العالمية للاستثمار والتنمية (ICID.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348298&All=",
+      "ticker": "ICID.CA"
+    },
+    {
+      "title": "قرة لمشروعات الطاقة والاستثمار (KORA.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348293&All=",
+      "ticker": "KORA.CA"
     }
   ]
 }
