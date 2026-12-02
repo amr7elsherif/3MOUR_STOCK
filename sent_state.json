@@ -27,7 +27,11 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348357&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348358&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348359&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348360&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348360&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348361&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348364&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348365&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348366&All="
   ],
   "significant_articles": [
     {
@@ -44,6 +48,11 @@
       "title": "(مصر انتركوننتال لصناعة الجرانيت والرخام (ايجى ستون (MISR.CA) تعلن نتائج أعمالها  عن الفترة: من 01/01/2026 إلى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348339&All=",
       "ticker": "MISR.CA"
+    },
+    {
+      "title": "مصر لتأمينات الحياة (MLIC.CA) مرفق القوائم المالية عن الفترة المالية المنتهية فى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348361&All=",
+      "ticker": "MLIC.CA"
     }
   ]
 }
