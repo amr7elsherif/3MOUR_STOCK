@@ -6,7 +6,15 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348330&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348331&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348332&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348333&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348333&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348334&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348335&All="
   ],
-  "significant_articles": []
+  "significant_articles": [
+    {
+      "title": "العالمية للاستثمار والتنمية (ICID.CA) بيان من الشركة",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348334&All=",
+      "ticker": "ICID.CA"
+    }
+  ]
 }
