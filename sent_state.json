@@ -10,7 +10,9 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348334&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348335&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348336&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348337&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348337&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348338&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348339&All="
   ],
   "significant_articles": [
     {
@@ -22,6 +24,11 @@
       "title": "العربية لاستصلاح الاراضي (EALR.CA) القوائم المالية",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348337&All=",
       "ticker": "EALR.CA"
+    },
+    {
+      "title": "(مصر انتركوننتال لصناعة الجرانيت والرخام (ايجى ستون (MISR.CA) تعلن نتائج أعمالها  عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348339&All=",
+      "ticker": "MISR.CA"
     }
   ]
 }
