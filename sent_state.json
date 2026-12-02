@@ -9,13 +9,19 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348333&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348334&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348335&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348336&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348336&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348337&All="
   ],
   "significant_articles": [
     {
       "title": "العالمية للاستثمار والتنمية (ICID.CA) بيان من الشركة",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348334&All=",
       "ticker": "ICID.CA"
+    },
+    {
+      "title": "العربية لاستصلاح الاراضي (EALR.CA) القوائم المالية",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348337&All=",
+      "ticker": "EALR.CA"
     }
   ]
 }
