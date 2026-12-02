@@ -37,7 +37,14 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348367&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348368&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348369&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348370&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348370&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348371&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348372&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348373&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348374&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348375&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348376&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348377&All="
   ],
   "significant_articles": [
     {
@@ -59,6 +66,21 @@
       "title": "مصر لتأمينات الحياة (MLIC.CA) مرفق القوائم المالية عن الفترة المالية المنتهية فى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348361&All=",
       "ticker": "MLIC.CA"
+    },
+    {
+      "title": "ديجيتايز للاستثمار والتقنية (DGTZ.CA) قرار لجنة القيد بجلستها المنعقدة بتاريخ 02/12/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348373&All=",
+      "ticker": "DGTZ.CA"
+    },
+    {
+      "title": "الاولى للاستثمار والتنمية العقارية (FIRE.CA) قرار لجنة القيد بجلستها المنعقدة بتاريخ 02/12/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348372&All=",
+      "ticker": "FIRE.CA"
+    },
+    {
+      "title": "بريميم هيلثكير جروب (PHGC.CA) قرار لجنة القيد بجلستها المنعقدة بتاريخ 02/12/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348371&All=",
+      "ticker": "PHGC.CA"
     }
   ]
 }
