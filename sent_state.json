@@ -1,4 +1,17 @@
 {
   "date": "03/12/2026",
-  "sent_links": []
+  "sent_links": [
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348390&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348391&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348392&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348393&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348395&All="
+  ],
+  "significant_articles": [
+    {
+      "title": "جولدن تكس للاصواف (GTWL.CA) اعلان تذكيري",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348392&All=",
+      "ticker": "GTWL.CA"
+    }
+  ]
 }
