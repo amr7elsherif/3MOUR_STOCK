@@ -1,43 +1,4 @@
 {
-  "date": "03/12/2026",
-  "sent_links": [
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348390&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348391&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348392&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348393&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348394&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348395&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348396&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348397&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348398&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348400&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348402&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348405&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348406&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348407&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348408&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348412&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348418&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348419&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348420&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348425&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348426&All="
-  ],
-  "significant_articles": [
-    {
-      "title": "جولدن تكس للاصواف (GTWL.CA) اعلان تذكيري",
-      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348392&All=",
-      "ticker": "GTWL.CA"
-    },
-    {
-      "title": "الخدمات الملاحية والبترولية  - ماريديف (MOIL.CA) تعلن نتائج أعمالها المستقلة  عن الفترة: من 01/01/2026 إلى 30/09/2026",
-      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348406&All=",
-      "ticker": "MOIL.CA"
-    },
-    {
-      "title": "الخدمات الملاحية والبترولية  - ماريديف (MOIL.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
-      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348405&All=",
-      "ticker": "MOIL.CA"
-    }
-  ]
+  "date": "06/12/2026",
+  "sent_links": []
 }
