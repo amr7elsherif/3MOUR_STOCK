@@ -20,7 +20,8 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348444&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348445&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348446&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348454&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348454&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348456&All="
   ],
   "significant_articles": [
     {
@@ -37,6 +38,11 @@
       "title": "كونكريت فاشون جروب للاستثمارات التجارية والصناعية (CFGH.CA) مرفق القوائم المالية المستقلة  عن الفترة المالية المنتهية في 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348439&All=",
       "ticker": "CFGH.CA"
+    },
+    {
+      "title": "المصرية الدولية للصناعات الدوائية - ايبيكو (PHAR.CA) - بيان من الشركة",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348456&All=",
+      "ticker": "PHAR.CA"
     }
   ]
 }
