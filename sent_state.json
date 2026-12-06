@@ -11,13 +11,26 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348434&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348435&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348437&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348438&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348438&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348439&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348440&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348441&All="
   ],
   "significant_articles": [
     {
       "title": "المالية و الصناعية المصرية (EFIC.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348434&All=",
       "ticker": "EFIC.CA"
+    },
+    {
+      "title": "كونكريت فاشون جروب للاستثمارات التجارية والصناعية (CFGH.CA) مرفق القوائم المالية المجمعة عن الفترة المالية المنتهية في 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348440&All=",
+      "ticker": "CFGH.CA"
+    },
+    {
+      "title": "كونكريت فاشون جروب للاستثمارات التجارية والصناعية (CFGH.CA) مرفق القوائم المالية المستقلة  عن الفترة المالية المنتهية في 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348439&All=",
+      "ticker": "CFGH.CA"
     }
   ]
 }
