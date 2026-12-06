@@ -6,7 +6,18 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348429&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348430&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348431&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348432&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348432&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348433&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348434&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348435&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348437&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348438&All="
   ],
-  "significant_articles": []
+  "significant_articles": [
+    {
+      "title": "المالية و الصناعية المصرية (EFIC.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348434&All=",
+      "ticker": "EFIC.CA"
+    }
+  ]
 }
