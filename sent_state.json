@@ -2,7 +2,16 @@
   "date": "07/12/2026",
   "sent_links": [
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348467&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348468&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348468&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348469&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348470&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348471&All="
   ],
-  "significant_articles": []
+  "significant_articles": [
+    {
+      "title": "الحديد والصلب للمناجم والمحاجر (ISMQ.CA) تعلن نتائج أعمالها  عن الفترة من 01/07/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348471&All=",
+      "ticker": "ISMQ.CA"
+    }
+  ]
 }
