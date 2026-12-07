@@ -11,7 +11,9 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348474&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348475&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348476&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348479&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348479&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348481&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348482&All="
   ],
   "significant_articles": [
     {
@@ -28,6 +30,11 @@
       "title": "شركة مستشفي كليوباترا (CLHO.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348473&All=",
       "ticker": "CLHO.CA"
+    },
+    {
+      "title": "جنوب الوادى للاسمنت (SVCE.CA) مرفق القوائم المالية المستقلة عن الفترة المالية المنتهية في 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348481&All=",
+      "ticker": "SVCE.CA"
     }
   ]
 }
