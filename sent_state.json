@@ -14,7 +14,9 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348479&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348481&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348482&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348484&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348484&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348485&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348486&All="
   ],
   "significant_articles": [
     {
@@ -36,6 +38,11 @@
       "title": "جنوب الوادى للاسمنت (SVCE.CA) مرفق القوائم المالية المستقلة عن الفترة المالية المنتهية في 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348481&All=",
       "ticker": "SVCE.CA"
+    },
+    {
+      "title": "شارم دريمز للاستثمار السياحى (SDTI.CA) مرفق القوائم المالية  عن الفترة المالية المنتهية في 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348486&All=",
+      "ticker": "SDTI.CA"
     }
   ]
 }
