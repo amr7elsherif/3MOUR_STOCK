@@ -3,7 +3,23 @@
   "sent_links": [
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348510&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348511&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348512&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348512&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348513&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348514&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348515&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348516&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348517&All="
   ],
-  "significant_articles": []
+  "significant_articles": [
+    {
+      "title": "اسباير كابيتال القابضة للاستثمارات المالية (ASPI.CA) تعلن نتائج أعمالها المستقلة  عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348517&All=",
+      "ticker": "ASPI.CA"
+    },
+    {
+      "title": "اسباير كابيتال القابضة للاستثمارات المالية (ASPI.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348516&All=",
+      "ticker": "ASPI.CA"
+    }
+  ]
 }
