@@ -8,7 +8,11 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348514&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348515&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348516&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348517&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348517&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348518&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348519&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348520&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348521&All="
   ],
   "significant_articles": [
     {
@@ -20,6 +24,16 @@
       "title": "اسباير كابيتال القابضة للاستثمارات المالية (ASPI.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348516&All=",
       "ticker": "ASPI.CA"
+    },
+    {
+      "title": "Taaleem Management Services تعليم لخدمات الإدارة (TALM.CA) - القوائم المالية - باللغة الانجليزية",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348520&All=",
+      "ticker": "TALM.CA"
+    },
+    {
+      "title": "الدلتا للسكر (SUGR.CA) - تقرير الجهاز المركزى للمحاسبات عن القوائم المالية عن الفترة المالية المنتهية فى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348518&All=",
+      "ticker": "SUGR.CA"
     }
   ]
 }
