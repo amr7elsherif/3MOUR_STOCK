@@ -25,7 +25,8 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348535&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348536&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348537&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348544&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348544&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348545&All="
   ],
   "significant_articles": [
     {
@@ -47,6 +48,11 @@
       "title": "الدلتا للسكر (SUGR.CA) - تقرير الجهاز المركزى للمحاسبات عن القوائم المالية عن الفترة المالية المنتهية فى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348518&All=",
       "ticker": "SUGR.CA"
+    },
+    {
+      "title": "مصر لإنتاج الأسمدة - موبكو (MFPC.CA) - مرفق القوائم المالية عن الفترة المالية المنتهية في 30/09/2026 - باللغة الانجليزية",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348545&All=",
+      "ticker": "MFPC.CA"
     }
   ]
 }
