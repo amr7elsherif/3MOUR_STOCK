@@ -15,7 +15,13 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348565&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348566&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348567&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348568&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348568&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348569&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348570&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348571&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348572&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348573&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348574&All="
   ],
   "significant_articles": [
     {
@@ -37,6 +43,21 @@
       "title": "مينا فارم للأدوية و الصناعات الكيماوية (MIPH.CA) تعلن نتائج أعمالها المستقلة  عن الفترة: من 01/01/2026 إلى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348566&All=",
       "ticker": "MIPH.CA"
+    },
+    {
+      "title": "النصر للملابس والمنسوجات - كابو (KABO.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/07/2025 إلى 31/03/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348574&All=",
+      "ticker": "KABO.CA"
+    },
+    {
+      "title": "النصر للملابس والمنسوجات - كابو (KABO.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/07/2025 إلى 31/12/2025",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348572&All=",
+      "ticker": "KABO.CA"
+    },
+    {
+      "title": "جراند انفستمنت القابضة للاستثمارات المالية (GRCA.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/04/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348570&All=",
+      "ticker": "GRCA.CA"
     }
   ]
 }
