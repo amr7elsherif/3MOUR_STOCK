@@ -10,7 +10,12 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348560&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348561&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348562&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348563&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348563&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348564&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348565&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348566&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348567&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348568&All="
   ],
   "significant_articles": [
     {
@@ -27,6 +32,11 @@
       "title": "المطورون العرب القابضة (ARAB.CA) مرفق القوائم المالية المستقلة عن الفترة المالية المنتهية في 30/06/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348560&All=",
       "ticker": "ARAB.CA"
+    },
+    {
+      "title": "مينا فارم للأدوية و الصناعات الكيماوية (MIPH.CA) تعلن نتائج أعمالها المستقلة  عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348566&All=",
+      "ticker": "MIPH.CA"
     }
   ]
 }
