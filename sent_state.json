@@ -25,7 +25,8 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348576&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348577&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348578&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348579&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348579&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348580&All="
   ],
   "significant_articles": [
     {
@@ -62,6 +63,11 @@
       "title": "جراند انفستمنت القابضة للاستثمارات المالية (GRCA.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/04/2026 إلى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348570&All=",
       "ticker": "GRCA.CA"
+    },
+    {
+      "title": "مصر لتأمينات الحياة (MLIC.CA) مرفق القوائم المالية باللغة الانجليزيةعن الفترة المالية المنتهية في 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348580&All=",
+      "ticker": "MLIC.CA"
     }
   ]
 }
