@@ -2,7 +2,22 @@
   "date": "09/12/2026",
   "sent_links": [
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348554&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348555&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348555&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348556&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348557&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348558&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348559&All="
   ],
-  "significant_articles": []
+  "significant_articles": [
+    {
+      "title": "المطورون العرب القابضة (ARAB.CA) مرفق القوائم المالية المجمعة عن الفترة المالية المنتهية في 30/06/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348559&All=",
+      "ticker": "ARAB.CA"
+    },
+    {
+      "title": "اطلس للاستثمار والصناعات الغذائية (AIFI.CA) تعلن نتائج أعمالها المستقلة  عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348556&All=",
+      "ticker": "AIFI.CA"
+    }
+  ]
 }
