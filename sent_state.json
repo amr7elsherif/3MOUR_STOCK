@@ -27,7 +27,9 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348578&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348579&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348580&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348583&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348583&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348586&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=64215&All="
   ],
   "significant_articles": [
     {
@@ -69,6 +71,11 @@
       "title": "مصر لتأمينات الحياة (MLIC.CA) مرفق القوائم المالية باللغة الانجليزيةعن الفترة المالية المنتهية في 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348580&All=",
       "ticker": "MLIC.CA"
+    },
+    {
+      "title": "مصر للزيوت و الصابون (MOSC.CA) - مرفق القوائم المالية عن الفترة المالية المنتهية في 30/09/2026 باللغة الانجليزية",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348586&All=",
+      "ticker": "MOSC.CA"
     }
   ]
 }
