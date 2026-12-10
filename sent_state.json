@@ -5,13 +5,23 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348596&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348597&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348598&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348599&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348599&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348600&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348602&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348604&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348605&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348607&All="
   ],
   "significant_articles": [
     {
       "title": "المجموعة المتكاملة للأعمال الهندسية (INEG.CA) - بيان من الشركة (سوق الشركات الصغيرة والمتوسطة)",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348598&All=",
       "ticker": "INEG.CA"
+    },
+    {
+      "title": "انترناشيونال بزنيس كوربوريشن للتجارة والتوكيلات التجارية (IBCT.CA) تعلن نتائج أعمالها  عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348602&All=",
+      "ticker": "IBCT.CA"
     }
   ]
 }
