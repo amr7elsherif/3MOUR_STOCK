@@ -11,7 +11,9 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348604&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348605&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348607&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348608&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348608&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348609&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348610&All="
   ],
   "significant_articles": [
     {
@@ -23,6 +25,11 @@
       "title": "انترناشيونال بزنيس كوربوريشن للتجارة والتوكيلات التجارية (IBCT.CA) تعلن نتائج أعمالها  عن الفترة: من 01/01/2026 إلى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348602&All=",
       "ticker": "IBCT.CA"
+    },
+    {
+      "title": "مجموعة جى . أم . سى للاستثمارات الصناعية و التجارية المالية (GMCI.CA) - بيان من الشركة",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348610&All=",
+      "ticker": "GMCI.CA"
     }
   ]
 }
