@@ -1,4 +1,17 @@
 {
   "date": "13/12/2026",
-  "sent_links": []
+  "sent_links": [
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348614&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348615&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348616&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348617&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348618&All="
+  ],
+  "significant_articles": [
+    {
+      "title": "سي أي كابيتال القابضة للاستثمارات المالية (CICH.CA) - بيان من الشركة",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348615&All=",
+      "ticker": "CICH.CA"
+    }
+  ]
 }
