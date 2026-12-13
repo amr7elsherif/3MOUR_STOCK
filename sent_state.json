@@ -8,7 +8,18 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348618&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348619&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348620&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348621&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348621&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348622&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348623&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348625&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348626&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348627&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348628&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348629&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348630&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348631&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348632&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348633&All="
   ],
   "significant_articles": [
     {
@@ -20,6 +31,26 @@
       "title": "الدلتا للتأمين (DEIN.CA) اعلان تذكيرى",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348619&All=",
       "ticker": "DEIN.CA"
+    },
+    {
+      "title": "فيوتشر كير للصناعات الطبية (FCMD.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348633&All=",
+      "ticker": "FCMD.CA"
+    },
+    {
+      "title": "اوراسكوم للاستثمار القابضه (OIH.CA) - بيان من الشركة",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348628&All=",
+      "ticker": "OIH.CA"
+    },
+    {
+      "title": "جولدن بيراميدز بلازا (GPPL.CA) القوائم المالية المجمعة",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348625&All=",
+      "ticker": "GPPL.CA"
+    },
+    {
+      "title": "جولدن تكس للاصواف (GTWL.CA) مرفق القوائم المالية عن الفترة المالية المنتهية في 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348622&All=",
+      "ticker": "GTWL.CA"
     }
   ]
 }
