@@ -19,7 +19,11 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348630&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348631&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348632&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348633&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348633&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348634&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348635&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348636&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348637&All="
   ],
   "significant_articles": [
     {
@@ -51,6 +55,11 @@
       "title": "جولدن تكس للاصواف (GTWL.CA) مرفق القوائم المالية عن الفترة المالية المنتهية في 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348622&All=",
       "ticker": "GTWL.CA"
+    },
+    {
+      "title": "فيوتشر كير للصناعات الطبية (FCMD.CA) تعلن نتائج أعمالها المستقلة  عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348634&All=",
+      "ticker": "FCMD.CA"
     }
   ]
 }
