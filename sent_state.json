@@ -23,7 +23,9 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348634&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348635&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348636&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348637&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348637&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348638&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348639&All="
   ],
   "significant_articles": [
     {
@@ -60,6 +62,16 @@
       "title": "فيوتشر كير للصناعات الطبية (FCMD.CA) تعلن نتائج أعمالها المستقلة  عن الفترة: من 01/01/2026 إلى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348634&All=",
       "ticker": "FCMD.CA"
+    },
+    {
+      "title": "المصرية للمنتجعات السياحية (EGTS.CA) القوائم المالية المجمعة",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348639&All=",
+      "ticker": "EGTS.CA"
+    },
+    {
+      "title": "المصرية للمنتجعات السياحية (EGTS.CA) القوائم المالية المستقلة",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348638&All=",
+      "ticker": "EGTS.CA"
     }
   ]
 }
