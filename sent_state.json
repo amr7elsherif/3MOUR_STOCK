@@ -2,13 +2,20 @@
   "date": "14/12/2026",
   "sent_links": [
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348654&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348655&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348655&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348656&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348657&All="
   ],
   "significant_articles": [
     {
       "title": "الشركة العربية لادارة وتطوير الاصول (ACAMD.CA) تعلن نتائج أعمالها  عن الفترة: من 01/01/2026 إلى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348655&All=",
       "ticker": "ACAMD.CA"
+    },
+    {
+      "title": "الدلتا للسكر (SUGR.CA) - رد الشركة علي تقرير الجهاز المركزي للمحاسبات عن القوائم المالية عن الفترة المالية المنتهية في 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348657&All=",
+      "ticker": "SUGR.CA"
     }
   ]
 }
