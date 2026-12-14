@@ -9,7 +9,8 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348665&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348666&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348667&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348669&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348669&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=64245&All="
   ],
   "significant_articles": [
     {
@@ -21,6 +22,11 @@
       "title": "الدلتا للسكر (SUGR.CA) - رد الشركة علي تقرير الجهاز المركزي للمحاسبات عن القوائم المالية عن الفترة المالية المنتهية في 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348657&All=",
       "ticker": "SUGR.CA"
+    },
+    {
+      "title": "شركة او جى كابيتال للاستثمارات ذات غرض الاستحواذ (OCAP.CA) تقديم مستندات قيد زيادة راس المال المرخص به و قيد اسهم زيادة راس المال المصدر و المدفوع",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=64245&All=",
+      "ticker": "OCAP.CA"
     }
   ]
 }
