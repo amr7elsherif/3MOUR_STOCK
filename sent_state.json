@@ -1,44 +1,4 @@
 {
-  "date": "14/12/2026",
-  "sent_links": [
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348654&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348655&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348656&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348657&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348664&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348665&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348666&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348667&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348669&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348675&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348677&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348678&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348679&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348696&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348702&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=64245&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=64247&All="
-  ],
-  "significant_articles": [
-    {
-      "title": "الشركة العربية لادارة وتطوير الاصول (ACAMD.CA) تعلن نتائج أعمالها  عن الفترة: من 01/01/2026 إلى 30/09/2026",
-      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348655&All=",
-      "ticker": "ACAMD.CA"
-    },
-    {
-      "title": "الدلتا للسكر (SUGR.CA) - رد الشركة علي تقرير الجهاز المركزي للمحاسبات عن القوائم المالية عن الفترة المالية المنتهية في 30/09/2026",
-      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348657&All=",
-      "ticker": "SUGR.CA"
-    },
-    {
-      "title": "شركة او جى كابيتال للاستثمارات ذات غرض الاستحواذ (OCAP.CA) تقديم مستندات قيد زيادة راس المال المرخص به و قيد اسهم زيادة راس المال المصدر و المدفوع",
-      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=64245&All=",
-      "ticker": "OCAP.CA"
-    },
-    {
-      "title": "هيبكو للاستثمارات التجارية والتنمية العقارية (HBCO.CA) - بيان من الشركة (سوق الشركات الصغيرة والمتوسطة)",
-      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348675&All=",
-      "ticker": "HBCO.CA"
-    }
-  ]
+  "date": "15/12/2026",
+  "sent_links": []
 }
