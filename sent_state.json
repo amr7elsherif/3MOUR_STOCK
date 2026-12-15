@@ -3,7 +3,18 @@
   "sent_links": [
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348717&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348718&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348719&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348719&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348720&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348721&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348722&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348723&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348724&All="
   ],
-  "significant_articles": []
+  "significant_articles": [
+    {
+      "title": "العامة لاستصلاح الاراضي و التنمية و التعمير (AALR.CA) تعلن نتائج أعمالها  عن الفترة المنتهية في 30/06/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348722&All=",
+      "ticker": "AALR.CA"
+    }
+  ]
 }
