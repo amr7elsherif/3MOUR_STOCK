@@ -12,7 +12,12 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348780&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348781&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348782&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348783&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348783&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348784&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348785&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348786&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348787&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348788&All="
   ],
   "significant_articles": [
     {
@@ -24,6 +29,16 @@
       "title": "روبكس العالميه لتصنيع البلاستيك والأكريلك (RUBX.CA) اعلان تذكيري",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348781&All=",
       "ticker": "RUBX.CA"
+    },
+    {
+      "title": "الصناعات الغذائية العربية-دومتى (DOMT.CA) تعلن نتائج أعمالها المستقلة  عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348786&All=",
+      "ticker": "DOMT.CA"
+    },
+    {
+      "title": "الصناعات الغذائية العربية-دومتى (DOMT.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348784&All=",
+      "ticker": "DOMT.CA"
     }
   ]
 }
