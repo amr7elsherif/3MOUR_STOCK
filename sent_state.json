@@ -24,8 +24,15 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348808&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348809&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348810&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348811&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348812&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348814&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348813&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348814&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348815&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348816&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348817&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348818&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348819&All="
   ],
   "significant_articles": [
     {
@@ -47,6 +54,11 @@
       "title": "الصناعات الغذائية العربية-دومتى (DOMT.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348784&All=",
       "ticker": "DOMT.CA"
+    },
+    {
+      "title": "مصر للالومنيوم (EGAL.CA) تعلن نتائج أعمالها  عن الفترة من 01/07/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348815&All=",
+      "ticker": "EGAL.CA"
     }
   ]
 }
