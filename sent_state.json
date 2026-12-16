@@ -40,7 +40,20 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348824&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348825&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348826&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348827&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348827&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348828&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348829&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348830&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348831&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348832&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348833&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348834&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348835&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348836&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348837&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348838&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348839&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348840&All="
   ],
   "significant_articles": [
     {
@@ -67,6 +80,11 @@
       "title": "مصر للالومنيوم (EGAL.CA) تعلن نتائج أعمالها  عن الفترة من 01/07/2026 إلى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348815&All=",
       "ticker": "EGAL.CA"
+    },
+    {
+      "title": "الاسكندرية للغزل والنسيج (سبينالكس) (SPIN.CA) قرار لجنة القيد بجلستها المنعقدة بتاريخ 16/12/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348828&All=",
+      "ticker": "SPIN.CA"
     }
   ]
 }
