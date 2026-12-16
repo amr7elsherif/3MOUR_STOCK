@@ -3,7 +3,17 @@
   "sent_links": [
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348772&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348773&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348774&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348774&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348775&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348776&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348777&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348778&All="
   ],
-  "significant_articles": []
+  "significant_articles": [
+    {
+      "title": "المجموعة المتكاملة للأعمال الهندسية (INEG.CA) بيان من الهيئة العامة للرقابة المالية",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348778&All=",
+      "ticker": "INEG.CA"
+    }
+  ]
 }
