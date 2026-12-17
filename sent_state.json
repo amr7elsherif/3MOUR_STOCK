@@ -13,7 +13,9 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348850&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348862&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348863&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348876&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348872&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348876&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348887&All="
   ],
   "significant_articles": [
     {
@@ -35,6 +37,11 @@
       "title": "العربية لمنتجات الألبان\" آراب ديرى - باندا\" (ADPC.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348848&All=",
       "ticker": "ADPC.CA"
+    },
+    {
+      "title": "المصريه لمدينة الانتاج الاعلامى (MPRC.CA) - رد الشركة علي تقرير الجهاز المركزي للمحاسبات عن القوائم المالية المجمعة عن الفترة المالية المنتهية في 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348887&All=",
+      "ticker": "MPRC.CA"
     }
   ]
 }
