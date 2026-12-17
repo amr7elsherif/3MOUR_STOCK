@@ -6,7 +6,11 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348843&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348844&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348845&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348846&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348846&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348847&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348848&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348849&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348850&All="
   ],
   "significant_articles": [
     {
@@ -18,6 +22,16 @@
       "title": "الكابلات الكهربائية المصرية (ELEC.CA) بيان من الهيئة العامة للرقابة المالية",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348843&All=",
       "ticker": "ELEC.CA"
+    },
+    {
+      "title": "العربية لمنتجات الألبان\" آراب ديرى - باندا\" (ADPC.CA) تعلن نتائج أعمالها المستقلة  عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348849&All=",
+      "ticker": "ADPC.CA"
+    },
+    {
+      "title": "العربية لمنتجات الألبان\" آراب ديرى - باندا\" (ADPC.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348848&All=",
+      "ticker": "ADPC.CA"
     }
   ]
 }
