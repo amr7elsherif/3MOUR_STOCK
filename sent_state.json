@@ -1,4 +1,14 @@
 {
   "date": "17/12/2026",
-  "sent_links": []
+  "sent_links": [
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348841&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348842&All="
+  ],
+  "significant_articles": [
+    {
+      "title": "المطورون العرب القابضة (ARAB.CA) بيان من الشركة",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348841&All=",
+      "ticker": "ARAB.CA"
+    }
+  ]
 }
