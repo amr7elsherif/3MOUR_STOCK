@@ -20,13 +20,20 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348925&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348926&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348927&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348929&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348929&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348931&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348932&All="
   ],
   "significant_articles": [
     {
       "title": "جولدن بيراميدز بلازا (GPPL.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/06/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348916&All=",
       "ticker": "GPPL.CA"
+    },
+    {
+      "title": "المصرية لخدمات النقل والتجارة ايجيترانس نوسكو (ETRS.CA) بيان من الهيئة العامة للرقابة المالية",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348932&All=",
+      "ticker": "ETRS.CA"
     }
   ]
 }
