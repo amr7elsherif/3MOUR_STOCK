@@ -7,7 +7,16 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348912&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348913&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348914&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348915&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348915&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348916&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348917&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348918&All="
   ],
-  "significant_articles": []
+  "significant_articles": [
+    {
+      "title": "جولدن بيراميدز بلازا (GPPL.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/06/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=348916&All=",
+      "ticker": "GPPL.CA"
+    }
+  ]
 }
