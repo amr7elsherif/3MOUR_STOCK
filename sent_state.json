@@ -1,7 +1,16 @@
 {
   "date": "22/12/2026",
   "sent_links": [
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349006&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349006&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349007&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349008&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349009&All="
   ],
-  "significant_articles": []
+  "significant_articles": [
+    {
+      "title": "سبيد ميديكال (SPMD.CA) تعلن نتائج أعمالها المستقلة  عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349009&All=",
+      "ticker": "SPMD.CA"
+    }
+  ]
 }
