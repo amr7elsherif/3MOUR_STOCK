@@ -13,6 +13,9 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349050&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349051&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349052&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349053&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349054&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349055&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=64307&All="
   ],
   "significant_articles": [
@@ -20,6 +23,11 @@
       "title": "المجموعة المتكاملة للأعمال الهندسية (INEG.CA) - بيان من الشركة (سوق الشركات الصغيرة والمتوسطة)",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349042&All=",
       "ticker": "INEG.CA"
+    },
+    {
+      "title": "مطاحن مصر العليا (UEFM.CA) تعلن نتائج أعمالها المجمعة عن الفترة من 01/07/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349055&All=",
+      "ticker": "UEFM.CA"
     }
   ]
 }
