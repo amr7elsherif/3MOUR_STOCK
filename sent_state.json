@@ -16,6 +16,12 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349053&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349054&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349055&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349056&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349057&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349058&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349059&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349060&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349061&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=64307&All="
   ],
   "significant_articles": [
@@ -28,6 +34,21 @@
       "title": "مطاحن مصر العليا (UEFM.CA) تعلن نتائج أعمالها المجمعة عن الفترة من 01/07/2026 إلى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349055&All=",
       "ticker": "UEFM.CA"
+    },
+    {
+      "title": "سبيد ميديكال (SPMD.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349059&All=",
+      "ticker": "SPMD.CA"
+    },
+    {
+      "title": "العربية لحليج الأقطان (ACGC.CA) تعلن نتائج أعمالها المستقلة  عن الفترة المنتهية في 30/06/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349057&All=",
+      "ticker": "ACGC.CA"
+    },
+    {
+      "title": "العربية لحليج الأقطان (ACGC.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/07/2025 إلى 31/12/2025",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349056&All=",
+      "ticker": "ACGC.CA"
     }
   ]
 }
