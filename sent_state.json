@@ -1,34 +1,4 @@
 {
-  "date": "22/12/2026",
-  "sent_links": [
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349006&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349007&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349008&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349009&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349010&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349011&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349012&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349013&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349014&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349015&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349016&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349017&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349018&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349019&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349026&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349027&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349028&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349029&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349037&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349038&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349039&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349040&All="
-  ],
-  "significant_articles": [
-    {
-      "title": "سبيد ميديكال (SPMD.CA) تعلن نتائج أعمالها المستقلة  عن الفترة: من 01/01/2026 إلى 30/09/2026",
-      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349009&All=",
-      "ticker": "SPMD.CA"
-    }
-  ]
+  "date": "23/12/2026",
+  "sent_links": []
 }
