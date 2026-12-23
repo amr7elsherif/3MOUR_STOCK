@@ -1,4 +1,16 @@
 {
   "date": "23/12/2026",
-  "sent_links": []
+  "sent_links": [
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349041&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349042&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349043&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=64307&All="
+  ],
+  "significant_articles": [
+    {
+      "title": "المجموعة المتكاملة للأعمال الهندسية (INEG.CA) - بيان من الشركة (سوق الشركات الصغيرة والمتوسطة)",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349042&All=",
+      "ticker": "INEG.CA"
+    }
+  ]
 }
