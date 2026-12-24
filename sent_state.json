@@ -21,7 +21,9 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349106&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349107&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349108&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349110&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349110&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349111&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349113&All="
   ],
   "significant_articles": [
     {
@@ -48,6 +50,11 @@
       "title": "جيتكس للاستثمارات التجارية والصناعية (GTEX.CA) مرفق القوائم المالية المستقلة",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349106&All=",
       "ticker": "GTEX.CA"
+    },
+    {
+      "title": "او جى كابيتال للاستثمارات ذات غرض اللاستحواذ (OCAP.CA) - بيان من الشركة",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349111&All=",
+      "ticker": "OCAP.CA"
     }
   ]
 }
