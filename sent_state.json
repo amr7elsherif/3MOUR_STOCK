@@ -17,7 +17,10 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349100&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349101&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349102&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349103&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349103&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349106&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349107&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349108&All="
   ],
   "significant_articles": [
     {
@@ -34,6 +37,16 @@
       "title": "مجموعة جى . أم . سى للاستثمارات الصناعية و التجارية المالية (GMCI.CA) تعلن نتائج أعمالها  عن الفترة: من 01/01/2026 إلى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349102&All=",
       "ticker": "GMCI.CA"
+    },
+    {
+      "title": "جيتكس للاستثمارات التجارية والصناعية (GTEX.CA) مرفق القوائم المالية المجمعة",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349107&All=",
+      "ticker": "GTEX.CA"
+    },
+    {
+      "title": "جيتكس للاستثمارات التجارية والصناعية (GTEX.CA) مرفق القوائم المالية المستقلة",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349106&All=",
+      "ticker": "GTEX.CA"
     }
   ]
 }
