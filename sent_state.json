@@ -14,7 +14,9 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349097&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349098&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349099&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349100&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349100&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349101&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349102&All="
   ],
   "significant_articles": [
     {
@@ -26,6 +28,11 @@
       "title": "الاسكندرية للغزل والنسيج (سبينالكس) (SPIN.CA) تعلن نتائج أعمالها  عن الفترة المنتهية في 30/06/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349097&All=",
       "ticker": "SPIN.CA"
+    },
+    {
+      "title": "مجموعة جى . أم . سى للاستثمارات الصناعية و التجارية المالية (GMCI.CA) تعلن نتائج أعمالها  عن الفترة: من 01/01/2026 إلى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349102&All=",
+      "ticker": "GMCI.CA"
     }
   ]
 }
