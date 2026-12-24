@@ -1,4 +1,15 @@
 {
   "date": "24/12/2026",
-  "sent_links": []
+  "sent_links": [
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349087&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349088&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349089&All="
+  ],
+  "significant_articles": [
+    {
+      "title": "القاهرة للادوية والصناعات الكيماوية (CPCI.CA) القوائم المالية باللغة الانجليزية عن الفترة المالية المنتهية فى 30/09/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349089&All=",
+      "ticker": "CPCI.CA"
+    }
+  ]
 }
