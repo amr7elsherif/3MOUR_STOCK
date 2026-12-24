@@ -5,13 +5,24 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349088&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349089&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349090&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349091&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349091&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349092&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349093&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349094&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349095&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349096&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349097&All="
   ],
   "significant_articles": [
     {
       "title": "القاهرة للادوية والصناعات الكيماوية (CPCI.CA) القوائم المالية باللغة الانجليزية عن الفترة المالية المنتهية فى 30/09/2026",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349089&All=",
       "ticker": "CPCI.CA"
+    },
+    {
+      "title": "الاسكندرية للغزل والنسيج (سبينالكس) (SPIN.CA) تعلن نتائج أعمالها  عن الفترة المنتهية في 30/06/2026",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349097&All=",
+      "ticker": "SPIN.CA"
     }
   ]
 }
