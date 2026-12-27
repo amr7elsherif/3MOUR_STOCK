@@ -9,7 +9,15 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349155&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349156&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349157&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349158&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349158&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349159&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349160&All="
   ],
-  "significant_articles": []
+  "significant_articles": [
+    {
+      "title": "الدوليه للمحاصيل الزراعيه (IFAP.CA) - بيان من الشركة",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349160&All=",
+      "ticker": "IFAP.CA"
+    }
+  ]
 }
