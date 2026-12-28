@@ -6,7 +6,22 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349209&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349210&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349211&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349212&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349212&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349213&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349214&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349215&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349216&All="
   ],
-  "significant_articles": []
+  "significant_articles": [
+    {
+      "title": "مجموعة جى . أم . سى للاستثمارات الصناعية و التجارية المالية (GMCI.CA) - بيان من الشركة",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349215&All=",
+      "ticker": "GMCI.CA"
+    },
+    {
+      "title": "الدوليه للمحاصيل الزراعيه (IFAP.CA) - بيان من الشركة",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349214&All=",
+      "ticker": "IFAP.CA"
+    }
+  ]
 }
