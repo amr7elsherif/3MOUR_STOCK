@@ -13,7 +13,9 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349216&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349217&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349218&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349219&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349219&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349220&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=64332&All="
   ],
   "significant_articles": [
     {
@@ -25,6 +27,11 @@
       "title": "الدوليه للمحاصيل الزراعيه (IFAP.CA) - بيان من الشركة",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349214&All=",
       "ticker": "IFAP.CA"
+    },
+    {
+      "title": "الفنار للمقاولات العمومية والإنشاءات والتجارة والاستيراد (FNAR.CA) (سوق الشركات الصغيرة والمتوسطة)تقديم مستندات قيد أسهم زيادة رأس المال المصدر والمدفوع (زيادة مجانية)",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=64332&All=",
+      "ticker": "FNAR.CA"
     }
   ]
 }
