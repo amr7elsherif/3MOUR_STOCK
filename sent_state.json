@@ -4,7 +4,16 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349229&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349230&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349231&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349232&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349232&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349233&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349234&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349235&All="
   ],
-  "significant_articles": []
+  "significant_articles": [
+    {
+      "title": "الكابلات الكهربائية المصرية (ELEC.CA) اعلان تذكيرى",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349233&All=",
+      "ticker": "ELEC.CA"
+    }
+  ]
 }
