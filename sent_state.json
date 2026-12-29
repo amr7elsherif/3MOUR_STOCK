@@ -1,43 +1,4 @@
 {
-  "date": "28/12/2026",
-  "sent_links": [
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349207&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349208&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349209&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349210&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349211&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349212&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349213&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349214&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349215&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349216&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349217&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349218&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349219&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349220&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349223&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349224&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349225&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349226&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349227&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349228&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=64332&All="
-  ],
-  "significant_articles": [
-    {
-      "title": "مجموعة جى . أم . سى للاستثمارات الصناعية و التجارية المالية (GMCI.CA) - بيان من الشركة",
-      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349215&All=",
-      "ticker": "GMCI.CA"
-    },
-    {
-      "title": "الدوليه للمحاصيل الزراعيه (IFAP.CA) - بيان من الشركة",
-      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349214&All=",
-      "ticker": "IFAP.CA"
-    },
-    {
-      "title": "الفنار للمقاولات العمومية والإنشاءات والتجارة والاستيراد (FNAR.CA) (سوق الشركات الصغيرة والمتوسطة)تقديم مستندات قيد أسهم زيادة رأس المال المصدر والمدفوع (زيادة مجانية)",
-      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=64332&All=",
-      "ticker": "FNAR.CA"
-    }
-  ]
+  "date": "29/12/2026",
+  "sent_links": []
 }
