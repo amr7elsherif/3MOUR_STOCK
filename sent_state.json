@@ -1,39 +1,4 @@
 {
-  "date": "29/12/2026",
-  "sent_links": [
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349229&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349230&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349231&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349232&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349233&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349234&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349235&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349236&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349237&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349238&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349239&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349240&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349241&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349245&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349252&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349253&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349254&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349255&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349256&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349257&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349258&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=64363&All="
-  ],
-  "significant_articles": [
-    {
-      "title": "الكابلات الكهربائية المصرية (ELEC.CA) اعلان تذكيرى",
-      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349233&All=",
-      "ticker": "ELEC.CA"
-    },
-    {
-      "title": "شركة جروفا ذات غرض الاستحواذ (GROV.CA)  تقديم مستندات قيد زيادة راس المال المرخص به و قيد اسهم زيادة راس المال المصدر و المدفوع",
-      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=64363&All=",
-      "ticker": "GROV.CA"
-    }
-  ]
+  "date": "30/12/2026",
+  "sent_links": []
 }
