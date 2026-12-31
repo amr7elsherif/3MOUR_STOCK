@@ -9,13 +9,19 @@
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349288&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349289&All=",
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349290&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349291&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349291&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349292&All="
   ],
   "significant_articles": [
     {
       "title": "العربية لاستصلاح الاراضي (EALR.CA) تقرير الفحص المحدود",
       "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349286&All=",
       "ticker": "EALR.CA"
+    },
+    {
+      "title": "فرتيكا للصناعة و التجارة (VERT.CA) -  بيان من الشركة (سوق الشركات الصغيرة والمتوسطة)",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349292&All=",
+      "ticker": "VERT.CA"
     }
   ]
 }
