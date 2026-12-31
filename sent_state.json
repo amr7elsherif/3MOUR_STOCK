@@ -2,7 +2,20 @@
   "date": "31/12/2026",
   "sent_links": [
     "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349283&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349284&All="
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349284&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349285&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349286&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349287&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349288&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349289&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349290&All=",
+    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349291&All="
   ],
-  "significant_articles": []
+  "significant_articles": [
+    {
+      "title": "العربية لاستصلاح الاراضي (EALR.CA) تقرير الفحص المحدود",
+      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349286&All=",
+      "ticker": "EALR.CA"
+    }
+  ]
 }
