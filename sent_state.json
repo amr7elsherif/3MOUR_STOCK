@@ -1,27 +1,4 @@
 {
-  "date": "30/12/2026",
-  "sent_links": [
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349259&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349260&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349261&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349262&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349263&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349264&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349265&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349268&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349276&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349277&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349278&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349279&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349280&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349281&All=",
-    "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349282&All="
-  ],
-  "significant_articles": [
-    {
-      "title": "مجموعة النعيم العقارية القابضة (NARE.CA) - بيان من الشركة",
-      "link": "https://www.egx.com.eg/ar/BulletinNews.aspx?BCODE=349262&All=",
-      "ticker": "NARE.CA"
-    }
-  ]
+  "date": "31/12/2026",
+  "sent_links": []
 }
